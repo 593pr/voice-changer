@@ -1,0 +1,12 @@
+fastapi>=0.100.0
+uvicorn>=0.20.0
+numpy>=1.24.0
+scipy>=1.10.0
+sounddevice>=0.4.6
+python-multipart>=0.0.6
+python-socketio>=5.0.0
+simple-websocket>=1.0.0
+keyboard>=0.13.5
+pyworld>=0.3.0
+onnxruntime-gpu>=1.18.0
+soundfile>=0.12.0

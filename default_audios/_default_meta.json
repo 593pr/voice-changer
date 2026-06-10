@@ -1,0 +1,42 @@
+{
+  "dingdong.wav": {
+    "name": "叮咚提示",
+    "duration": 1.5,
+    "category": "提示音效"
+  },
+  "applause.wav": {
+    "name": "掌声欢呼",
+    "duration": 3.0,
+    "category": "氛围音效"
+  },
+  "countdown.wav": {
+    "name": "紧张倒计时",
+    "duration": 4.0,
+    "category": "氛围音效"
+  },
+  "swoosh.wav": {
+    "name": "穿越音效",
+    "duration": 2.0,
+    "category": "氛围音效"
+  },
+  "victory.wav": {
+    "name": "胜利音效",
+    "duration": 1.6,
+    "category": "趣味音效"
+  },
+  "fail.wav": {
+    "name": "搞笑失败",
+    "duration": 2.5,
+    "category": "趣味音效"
+  },
+  "alarm.wav": {
+    "name": "警报声",
+    "duration": 3.0,
+    "category": "氛围音效"
+  },
+  "laser.wav": {
+    "name": "激光音",
+    "duration": 0.5,
+    "category": "趣味音效"
+  }
+}

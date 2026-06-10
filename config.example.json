@@ -1,0 +1,29 @@
+{
+  "modelSlotIndex": 20,
+  "serverInputDeviceId": 1,
+  "serverOutputDeviceId": 15,
+  "pitch": 5,
+  "formant": 0.0,
+  "indexRatio": 0.75,
+  "silentThreshold": 0.005,
+  "extraConvertSize": 30.5,
+  "crossFadeOverlapSize": 4096,
+  "serverInputAudioGain": 1.0,
+  "serverOutputAudioGain": 1.0,
+  "tone": 0.0,
+  "f0Detector": "harvest",
+  "gpu": 0,
+  "effectType": "ai",
+  "aiModelName": "makima_en",
+  "activeEffects": [],
+  "monitorEnabled": false,
+  "monitorOutputDeviceId": 3,
+  "monitorVolume": 0.5,
+  "loaded_voice_models": {
+    "makima_en": {
+      "path": "models\\makima_en.onnx",
+      "voice_type": "RVC",
+      "description": ""
+    }
+  }
+}

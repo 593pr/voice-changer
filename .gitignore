@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Models (too large for GitHub)
+models/
+
+# Node
+client/demo/node_modules/
+client/demo/dist/
+
+# IDE / Tools
+.claude/
+.codebuddy/
+.workbuddy/
+
+# Local config (contains personal device IDs)
+config.json
+hotkeys.json
+
+# Audio files (user data)
+hot_audios/
+*.wav
+!default_audios/*.wav
